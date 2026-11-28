@@ -14,3 +14,7 @@ Choose the identifier header, paste CSV text or load two local files, then check
 
 This is a new prototype. The main branch contains the starting scaffold. The open implementation PR contains the runnable app. The baseline test checks the scaffold, then behavior tests describe the new capability. See [architecture](docs/architecture.svg).
 
+
+## Next.js interactive presentation
+
+Run npm install, then npm run dev and open the local address printed by Next.js. The presentation links to the full workspace. Run npm run build to create a standalone static site for a web server.
